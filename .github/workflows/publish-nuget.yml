@@ -154,14 +154,14 @@ jobs:
           --skip-duplicate
     
     - name: Upload NuGet Package Artifact
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       with:
         name: nuget-packages-${{ steps.version.outputs.version }}
         path: ./artifacts/*.nupkg
         retention-days: 90
     
     - name: Upload Symbol Package Artifact
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: always()
       with:
         name: symbol-packages-${{ steps.version.outputs.version }}
