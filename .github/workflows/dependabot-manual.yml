@@ -39,7 +39,7 @@ jobs:
           echo "$RESPONSE" > dependabot-trigger-response.json
 
       - name: Upload response
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: dependabot-response
           path: dependabot-trigger-response.json
